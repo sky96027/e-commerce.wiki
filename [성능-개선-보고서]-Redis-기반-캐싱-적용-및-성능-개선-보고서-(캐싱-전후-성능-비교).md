@@ -101,7 +101,7 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 캐싱 전 후 성능 테스트
 
-=== 거래 내역 조회 캐시 성능 비교 ===
+**=== 거래 내역 조회 캐시 성능 비교 ===**
 
 캐시 미스(DB조회) : **19ms**
 
@@ -115,7 +115,7 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 ---
 
-=== 주문 조회 캐시 성능 비교 ===
+**=== 주문 조회 캐시 성능 비교 ===**
 캐시 미스 (DB 조회): **37ms**
 
 <img width="854" height="694" alt="3" src="https://github.com/user-attachments/assets/8aa6002d-c71a-4833-9929-6ea626d4417f" />
@@ -130,7 +130,7 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 ---
 
-=== 쿠폰 정책 조회 캐시 성능 비교 ===
+**=== 쿠폰 정책 조회 캐시 성능 비교 ===**
 캐시 미스 (DB 조회): **24ms**
 
 <img width="852" height="694" alt="5" src="https://github.com/user-attachments/assets/8a9786e6-f315-42b2-9a1f-16aad6d1bcb1" />
@@ -145,7 +145,7 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 ---
 
-=== 상품 상세(상품+상품옵션) 조회 캐시 성능 비교 ===
+**=== 상품 상세(상품+상품옵션) 조회 캐시 성능 비교 ===**
 캐시 미스 (DB 조회): **17 ms**
 
 <img width="851" height="691" alt="7" src="https://github.com/user-attachments/assets/81182d8d-033e-43b4-9ce5-1f6a418ffcc2" />
@@ -160,7 +160,7 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 ---
 
-=== 사용자 쿠폰 요약 조회 캐시 성능 비교 ===
+**=== 사용자 쿠폰 요약 조회 캐시 성능 비교 ===**
 캐시 미스 (DB 조회): **11 ms**
 
 <img width="846" height="695" alt="9" src="https://github.com/user-attachments/assets/37f4c9be-7c1e-4268-9649-688c48ec3027" />
