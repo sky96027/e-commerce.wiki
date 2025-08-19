@@ -105,54 +105,64 @@ Redis Hash: 재고 차감/증가 연산용으로만 사용 (Lua 스크립트
 
 캐시 미스(DB조회) : **19ms**
 
-![거래 내역 캐시 미스](../images/캐싱%20보고서%20이미지/1.png)
+<img width="852" height="479" alt="1" src="https://github.com/user-attachments/assets/e5daaded-68db-4f22-8721-880073f99874" />
+
 
 캐시 히트(메모리) : **9ms**
 
-![거래 내역 캐시 히트](../images/캐싱%20보고서%20이미지/2.png)
+<img width="852" height="485" alt="2" src="https://github.com/user-attachments/assets/7e7023b1-0fdc-425a-be73-206849616fcd" />
+
 
 **성능 향상: 약 2.11배**
 
 === 주문 조회 캐시 성능 비교 ===
 캐시 미스 (DB 조회): **37ms**
 
-![주문 캐시 미스](../images/캐싱%20보고서%20이미지/3.png)
+<img width="854" height="694" alt="3" src="https://github.com/user-attachments/assets/8aa6002d-c71a-4833-9929-6ea626d4417f" />
+
 
 캐시 히트 (메모리) : **12ms**
 
-![주문 캐시 히트](../images/캐싱%20보고서%20이미지/4.png)
+<img width="850" height="691" alt="4" src="https://github.com/user-attachments/assets/2740f2ed-4fb5-45e3-96bd-cd928b89de1a" />
+
 
 **성능 향상: 약 3.08배**
 
 === 쿠폰 정책 조회 캐시 성능 비교 ===
 캐시 미스 (DB 조회): **24ms**
 
-![쿠폰 정책 캐시 미스](../images/캐싱%20보고서%20이미지/5.png)
+<img width="852" height="694" alt="5" src="https://github.com/user-attachments/assets/8a9786e6-f315-42b2-9a1f-16aad6d1bcb1" />
+
 
 캐시 히트 (메모리): **10ms**
 
-![쿠폰 정책 캐시 히트](../images/캐싱%20보고서%20이미지/6.png)
+<img width="847" height="696" alt="6" src="https://github.com/user-attachments/assets/5122abbf-5359-4dcc-ab1c-833a6f8389b4" />
+
 
 **성능 향상: 약 2.4배**
 
 === 상품 상세(상품+상품옵션) 조회 캐시 성능 비교 ===
 캐시 미스 (DB 조회): **17 ms**
 
-![상품 상세 캐시 미스](../images/캐싱%20보고서%20이미지/7.png)
+<img width="851" height="691" alt="7" src="https://github.com/user-attachments/assets/81182d8d-033e-43b4-9ce5-1f6a418ffcc2" />
+
 
 캐시 히트 (메모리): **12 ms**
 
-![상품 상세 캐시 히트](../images/캐싱%20보고서%20이미지/8.png)
+<img width="849" height="702" alt="8" src="https://github.com/user-attachments/assets/654fc5f2-4d01-4ad2-9c11-21b9926d9b27" />
+
 
 **성능 향상: 약 1.42배**
 
 === 사용자 쿠폰 요약 조회 캐시 성능 비교 ===
 캐시 미스 (DB 조회): **11 ms**
 
-![사용자 쿠폰 캐시 미스](../images/캐싱%20보고서%20이미지/9.png)
+<img width="846" height="695" alt="9" src="https://github.com/user-attachments/assets/37f4c9be-7c1e-4268-9649-688c48ec3027" />
+
 
 캐시 히트 (메모리): **4 ms**
 
-![사용자 쿠폰 캐시 히트](../images/캐싱%20보고서%20이미지/10.png)
+<img width="848" height="695" alt="10" src="https://github.com/user-attachments/assets/f2dc860d-0c74-49a4-b955-074ef1f70bd5" />
 
-**성능 향상: 약 2.75배**
+
+**성능 향상: 약 2.75배**![alt](url)
