@@ -1,4 +1,4 @@
-https://github.com/sky96027/e-commerce/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-Redis-%EA%B8%B0%EB%B0%98-%EC%BA%90%EC%8B%B1-%EC%A0%81%EC%9A%A9-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EB%B3%B4%EA%B3%A0%EC%84%9C-(%EC%BA%90%EC%8B%B1-%EC%A0%84%ED%9B%84-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90)
+[캐싱 전략 보고서](https://github.com/sky96027/e-commerce/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EB%B3%B4%EA%B3%A0%EC%84%9C%5D-Redis-%EA%B8%B0%EB%B0%98-%EC%BA%90%EC%8B%B1-%EC%A0%81%EC%9A%A9-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EB%B3%B4%EA%B3%A0%EC%84%9C-(%EC%BA%90%EC%8B%B1-%EC%A0%84%ED%9B%84-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90))
 
 이전에 Redis Hash로 동작하게 한 재고 증가 서비스, 재고 감소 서비스에 정합성을 위한 복구 코드를 추가하고 인기 상품을 Redis의 자료 구조인 ZSet을 이용하여 구현하여야 한다.
 
